@@ -25,7 +25,7 @@ This repository collects that work in one place: my labs, hardware assignments, 
 
 | Project | What it is | Link |
 | --- | --- | --- |
-| **ScoutDog (final project)** | Supervised PiDog with a web dashboard, HUSKYLENS person following, local-AI patrol and 195 automated tests | [Final_Project_ScoutDog](ITAI2374-Robotics/Final_Project_ScoutDog/) |
+| **ScoutDog (final project)** | Supervised PiDog with a web dashboard, HUSKYLENS person following, local-AI patrol and 195 automated tests | [Final_Project_ScoutDog](ITAI2374-Robotics/Final_Project_ScoutDog/) · [Demo video](https://drive.google.com/drive/folders/16Y5A9btu2KNmkTWei4IUS7WjdrwOYUC8?usp=sharing) |
 | Lab 9: Face tracking | PiDog head follows a detected face with the camera | [Lab09](ITAI2374-Robotics/Labs/Lab09_Face_Tracking/) |
 | Lab 12: LLM agent | Voice commands turned into PiDog actions through an LLM | [Lab12](ITAI2374-Robotics/Labs/Lab12_LLM_Agent_Integration/) |
 | Lab 2: Robot build | PiDog assembly and 12-servo calibration, with a 22-photo build log | [Lab02](ITAI2374-Robotics/Labs/Lab02_Assembly_and_Calibration/) |

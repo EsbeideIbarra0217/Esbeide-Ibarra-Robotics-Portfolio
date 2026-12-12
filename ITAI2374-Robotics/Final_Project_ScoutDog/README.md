@@ -55,7 +55,7 @@ Details: [`results/VERIFIED_RESULTS.md`](results/VERIFIED_RESULTS.md) and the te
 
 These counts are servo-command completions, not measured distances or proof of tracking the same person. The mocked tests check the logic, not physical balance or collision avoidance.
 
-**Demo video:** *add link*
+**Demo video:** [Watch the ScoutDog demo (Google Drive)](https://drive.google.com/drive/folders/16Y5A9btu2KNmkTWei4IUS7WjdrwOYUC8?usp=sharing)
 
 ## How to run
 
