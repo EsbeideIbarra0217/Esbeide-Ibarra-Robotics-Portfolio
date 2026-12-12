@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Secrets - never commit keys
+.env
+*.key
+secrets.*
+api_key*
+
+# Large media (link videos instead)
+*.mov
+*.mp4
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

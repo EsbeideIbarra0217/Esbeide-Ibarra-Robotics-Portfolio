@@ -1,0 +1,16 @@
+# ScoutDog runtime (Raspberry Pi 5, Debian Trixie, Python 3.13)
+# pip-installable packages
+smbus2
+Pillow
+
+# Installed from SunFounder / system packages on the Pi (not from PyPI):
+#   pidog==1.4.0        https://github.com/sunfounder/pidog
+#   robot-hat==2.5.8    https://github.com/sunfounder/robot-hat
+#   picamera2==0.3.39   sudo apt install python3-picamera2  (needs system libcamera bindings)
+#
+# Local AI service (not a Python package):
+#   Ollama with models:  ollama pull llama3.2:3b
+#                        ollama pull qwen3-vl:2b-instruct
+#
+# Preview mode (python3 server.py --mode preview) and the unit tests need only
+# the Python standard library plus Pillow.
