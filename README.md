@@ -52,5 +52,4 @@ Esbeide-Ibarra-Robotics-Portfolio/
 ## Contact
 
 - GitHub: [EsbeideIbarra0217](https://github.com/EsbeideIbarra0217)
-- LinkedIn: *add link*
-- Email: *add email*
+
